@@ -1,0 +1,18 @@
+# Local Android signing material and generated outputs
+*.pk8
+*.der
+*.jks
+*.keystore
+*.pfx
+*.pem
+*.apk
+*.zip
+*.dex
+/build/AndroidManifest.xml
+.env*
+node_modules/
+# Personal OBS configuration, one-off migration helpers and local fixtures
+/Before-Key/
+/*.cjs
+/README.txt
+/test/sample.jpg
